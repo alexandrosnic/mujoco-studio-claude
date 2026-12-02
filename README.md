@@ -101,6 +101,11 @@ viewer address. Stop the viewer with `$studio stop`.
 - **One viewer at a time.** Starting a scene replaces the one being shown.
 - **No password on the viewer.** It listens on all network interfaces, so
   anyone who can reach the port can see it. Take care on shared networks.
+- **The daemon's control port is not authenticated either.** It listens on
+  `127.0.0.1` only, but an
+  [open upstream report](https://github.com/google-deepmind/robotics-antigravity-plugin/pull/16)
+  says a web page that finds the port could stop or reload the simulation or
+  read its state. Stop the viewer when you are not using it.
 - **Claude cannot see the browser.** It checks scenes through headless tests
   and the viewer's state, and says so in its reply.
 - **Tracks upstream.** The helper calls Google's `studiod.py`. If its options

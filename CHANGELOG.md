@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README: note that the daemon's control port has no authentication, with a
+  link to the upstream report (2026-12-02).
+
 ## 0.1.0 — 2026-11-23
 
 First version.
